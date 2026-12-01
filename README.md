@@ -355,16 +355,7 @@ CORS is configured in FastAPI to allow communication between the deployed fronte
 - Develop an analytics dashboard.
 - Generate downloadable prediction reports.
 
-## 👨‍💻 Author
-
-**Sujal Anvekar**
-
-BCA Graduate | Python | Machine Learning | FastAPI | React
-
-**GitHub:** https://github.com/SujalAnvekar
 
 ## ⚠️ Disclaimer
 
 StrokeCare is an educational machine learning project. Predictions are based on patterns learned from the training dataset and are intended for informational purposes only.
-
-The results are not medical diagnoses and should not replace professional medical advice, diagnosis, or treatment.
