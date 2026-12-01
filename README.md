@@ -4,9 +4,8 @@ An AI-powered web application that predicts the risk of stroke using patient hea
 
 ## 🌐 Live Demo
 
-- **Frontend:** Add your deployed Render frontend URL.
+- **Frontend:** https://stroke-prediction-model-frontend.onrender.com
 - **Backend API:** https://stroke-prediction-model-yceh.onrender.com
-- **API Documentation:** https://stroke-prediction-model-yceh.onrender.com/docs
 
 ## 📌 Project Overview
 
